@@ -2,6 +2,8 @@
 
 I like finding out why something broke, fixing it, and explaining it so it makes sense to the person who was stuck. These are the projects I built around that.
 
+**[Connect with me on LinkedIn](https://www.linkedin.com/in/aman-masih-69aab622a/)**
+
 <a href="https://github.com/amanmasih4/fixproof"><img src="img/fixproof.png" alt="FixProof: breaks Windows on purpose, fixes it, and proves the fix"></a>
 
 **[FixProof](https://github.com/amanmasih4/fixproof)** takes 12 common help desk problems, causes each one on a test machine, finds the cause and proves the fix worked. It runs every week on Windows 11 and Windows Server. [See the live report](https://amanmasih4.github.io/fixproof/)
