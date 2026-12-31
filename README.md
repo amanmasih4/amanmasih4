@@ -2,7 +2,7 @@
 
 I like finding out why something broke, fixing it, and explaining it so it makes sense to the person who was stuck. These are the projects I built around that.
 
-**[Connect with me on LinkedIn](https://www.linkedin.com/in/aman-masih-69aab622a/)**
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Aman_Masih-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/aman-masih-69aab622a/) [![FixProof live report](https://img.shields.io/endpoint?url=https%3A%2F%2Famanmasih4.github.io%2Ffixproof%2Fbadge.json&style=for-the-badge)](https://amanmasih4.github.io/fixproof/) [![AssetPulse live demo](https://img.shields.io/badge/AssetPulse-live_demo-3F5FE0?style=for-the-badge)](https://amanmasih4.github.io/assetpulse/)
 
 <a href="https://github.com/amanmasih4/fixproof"><img src="img/fixproof.png" alt="FixProof: breaks Windows on purpose, fixes it, and proves the fix"></a>
 
@@ -18,7 +18,7 @@ I like finding out why something broke, fixing it, and explaining it so it makes
 
 ## What I work with
 
-| | |
+| Area | Tools and tasks |
 |---|---|
 | **Support** | Windows 10 and 11, hardware, printers, accounts and permissions, ticket notes, help articles |
 | **Networking** | DNS, proxy, VPN and firewall problems, Wireshark, Packet Tracer |
